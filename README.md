@@ -123,3 +123,4 @@ Use **Tools > Export Profiles** with profile data included, copy the archive, th
 Tabprofile is an independent project and is not affiliated with Google, Mozilla, or Microsoft. Browser names and trademarks belong to their respective owners. Behavior of imported profiles depends on the browser version you run.
 
 <!-- m:b9a53984a2 -->
+
